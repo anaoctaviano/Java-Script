@@ -1,0 +1,22 @@
+{
+  "estabelecimento": "LanchoneteMc",
+  "cliente": {
+    "id": 1,
+    "nome": "Ana Vitória"
+  },
+  "itens": [
+    {
+      "item": "X-Burguer",
+      "quantidade": 2,
+      "precoUnitario": 20,
+      "subTotal": 40
+    },
+    {
+      "item": "Top Sunday",
+      "quantidade": 3,
+      "precoUnitario": 15,
+      "subTotal": 45
+    }
+  ],
+  "totalPagar": 85
+}

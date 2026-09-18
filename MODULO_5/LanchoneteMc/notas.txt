@@ -1,0 +1,21 @@
+Notas sobre o projeto da Lanchonete
+
+#Construção
+
+-usuarios.js
+    --Construir um usuário (id, nome, whats, email, cep) - 3 usuários - html(site)
+    --Função buscarUsuario(id)
+
+-pedidos.js
+    --Construir pedidos (id, usuarioId, produtoId, quantidade, valor) - 3 pedidos
+    --Função buscarPedidos(usuarioId)
+
+-produtos.js
+    --Construir produtos (id, nome, preco) - 5 produtos
+    --Função buscarProdutos()
+
+-index.js
+    --Importar os módulos
+    --Função fecharConta(usuarioId)
+    --Criar arquivo (a conta fechada)
+    --Try/Catch
